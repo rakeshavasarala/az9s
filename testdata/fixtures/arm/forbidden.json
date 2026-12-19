@@ -1,0 +1,6 @@
+{
+  "error": {
+    "code": "AuthorizationFailed",
+    "message": "The client 'ada@contoso.example.internal' with object id '00000000-0000-0000-0000-000000000031' does not have authorization to perform action 'Microsoft.ResourceGraph/resources/read' over scope '/subscriptions/00000000-0000-0000-0000-000000000011'."
+  }
+}

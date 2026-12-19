@@ -1,0 +1,17 @@
+{
+  "count": 1,
+  "data": [
+    {
+      "id": "/subscriptions/00000000-0000-0000-0000-000000000011/resourceGroups/app-prod-rg/providers/Microsoft.Compute/virtualMachines/contoso-web-vm",
+      "name": "contoso-web-vm",
+      "resourceGroup": "app-prod-rg",
+      "subscriptionId": "00000000-0000-0000-0000-000000000011",
+      "osDisk": { "name": "contoso-web-os", "diskSizeGB": 64 },
+      "dataDisks": [{ "name": "contoso-web-data", "diskSizeGB": 128 }],
+      "nics": [{ "id": "/subscriptions/00000000-0000-0000-0000-000000000011/resourceGroups/app-prod-rg/providers/Microsoft.Network/networkInterfaces/contoso-web-nic" }]
+    }
+  ],
+  "facets": [],
+  "resultTruncated": "false",
+  "totalRecords": 1
+}

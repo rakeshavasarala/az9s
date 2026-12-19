@@ -1,0 +1,12 @@
+{
+  "id": "/subscriptions/00000000-0000-0000-0000-000000000011/resourceGroups/app-prod-rg/providers/Microsoft.Compute/virtualMachines/contoso-web-vm",
+  "name": "contoso-web-vm",
+  "properties": {
+    "instanceView": {
+      "statuses": [
+        { "code": "ProvisioningState/succeeded" },
+        { "code": "PowerState/running" }
+      ]
+    }
+  }
+}

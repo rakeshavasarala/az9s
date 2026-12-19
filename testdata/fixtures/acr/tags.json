@@ -1,0 +1,12 @@
+{
+  "imageName": "production/alpine",
+  "registry": "contosoprodacr.azurecr.io",
+  "tags": [
+    {
+      "name": "3.20",
+      "digest": "sha256:110d2b6c84592561338aa040b1b14b7ab81c2f9edbd564c2285dd7d70d777086",
+      "createdTime": "2026-12-01T06:17:21.0856539Z",
+      "lastUpdateTime": "2026-12-02T06:17:21.0856539Z"
+    }
+  ]
+}

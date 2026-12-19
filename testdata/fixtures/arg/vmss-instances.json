@@ -1,0 +1,26 @@
+{
+  "count": 2,
+  "data": [
+    {
+      "id": "/subscriptions/00000000-0000-0000-0000-000000000011/resourceGroups/app-prod-rg/providers/Microsoft.Compute/virtualMachineScaleSets/contoso-web-vmss/virtualMachines/0",
+      "name": "contoso-web-vmss_0",
+      "resourceGroup": "app-prod-rg",
+      "subscriptionId": "00000000-0000-0000-0000-000000000011",
+      "zones": ["1"],
+      "powerState": "PowerState/running",
+      "latestModel": "true"
+    },
+    {
+      "id": "/subscriptions/00000000-0000-0000-0000-000000000011/resourceGroups/app-prod-rg/providers/Microsoft.Compute/virtualMachineScaleSets/contoso-web-vmss/virtualMachines/1",
+      "name": "contoso-web-vmss_1",
+      "resourceGroup": "app-prod-rg",
+      "subscriptionId": "00000000-0000-0000-0000-000000000011",
+      "zones": ["2"],
+      "powerState": "PowerState/running",
+      "latestModel": "false"
+    }
+  ],
+  "facets": [],
+  "resultTruncated": "false",
+  "totalRecords": 2
+}

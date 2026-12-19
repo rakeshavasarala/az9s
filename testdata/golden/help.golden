@@ -1,0 +1,25 @@
+az9s ─ ctx: contoso ─ user: ada@contoso.example.internal  <?>help
+<d> describe  <y> yaml/json  <o> portal  <u> url  <a> activity
+╔════════════════════════════════════ help ════════════════════════════════════╗
+║Global: : command  / filter  Enter drill  Esc back  ? help  Ctrl-R refresh    ║
+║Ctrl-W wide  Ctrl-Q quit                                                      ║
+║                                                                              ║
+║  d        describe                                                           ║
+║  y        yaml/json                                                          ║
+║  o        portal                                                             ║
+║  u        url                                                                ║
+║  a        activity                                                           ║
+║                                                                              ║
+║                                                                              ║
+║                                                                              ║
+║                                                                              ║
+║                                                                              ║
+║                                                                              ║
+║                                                                              ║
+║                                                                              ║
+║                                                                              ║
+║                                                                              ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+
+<res>   Resources(all)[3]   ↻ 30s

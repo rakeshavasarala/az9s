@@ -1,0 +1,25 @@
+az9s ─ ctx: contoso ─ user: ada@contoso.example.internal  <?>help
+<d> describe  <y> yaml/json  <o> portal  <u> url  <a> activity
+NAME             TYPE                              RESOURCE GROUP SUBSCRIPTION
+ contoso-prod-kv microsoft.keyvault/vaults         app-prod-rg    contoso-prod
+ contosoprodsa   microsoft.storage/storageaccounts app-prod-rg    contoso-prod
+ fabrikam-lab-vm microsoft.compute/virtualmachines lab-rg         fabrikam-dele…
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+:

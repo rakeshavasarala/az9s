@@ -1,0 +1,38 @@
+{
+  "count": 3,
+  "data": [
+    {
+      "id": "/subscriptions/00000000-0000-0000-0000-000000000011/resourceGroups/app-prod-rg/providers/Microsoft.Storage/storageAccounts/contosoprodsa",
+      "name": "contosoprodsa",
+      "type": "microsoft.storage/storageaccounts",
+      "resourceGroup": "app-prod-rg",
+      "subscriptionId": "00000000-0000-0000-0000-000000000011",
+      "subscriptionName": "contoso-prod",
+      "location": "westeurope",
+      "tags": { "env": "prod" }
+    },
+    {
+      "id": "/subscriptions/00000000-0000-0000-0000-000000000011/resourceGroups/app-prod-rg/providers/Microsoft.KeyVault/vaults/contoso-prod-kv",
+      "name": "contoso-prod-kv",
+      "type": "microsoft.keyvault/vaults",
+      "resourceGroup": "app-prod-rg",
+      "subscriptionId": "00000000-0000-0000-0000-000000000011",
+      "subscriptionName": "contoso-prod",
+      "location": "westeurope",
+      "tags": { "env": "prod" }
+    },
+    {
+      "id": "/subscriptions/00000000-0000-0000-0000-000000000013/resourceGroups/lab-rg/providers/Microsoft.Compute/virtualMachines/fabrikam-lab-vm",
+      "name": "fabrikam-lab-vm",
+      "type": "microsoft.compute/virtualmachines",
+      "resourceGroup": "lab-rg",
+      "subscriptionId": "00000000-0000-0000-0000-000000000013",
+      "subscriptionName": "fabrikam-delegated",
+      "location": "northeurope",
+      "tags": { "env": "lab" }
+    }
+  ],
+  "facets": [],
+  "resultTruncated": "false",
+  "totalRecords": 3
+}

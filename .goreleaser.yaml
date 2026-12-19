@@ -1,0 +1,31 @@
+version: 2
+project_name: az9s
+before:
+  hooks:
+    - go mod tidy
+builds:
+  - id: az9s
+    main: ./cmd/az9s
+    binary: az9s
+    env:
+      - CGO_ENABLED=0
+    goos: [linux, darwin, windows]
+    goarch: [amd64, arm64]
+    ldflags:
+      - -s -w -X github.com/rakeshavasarala/az9s/internal/app.version={{.Version}}
+checksum:
+  name_template: checksums.txt
+snapshot:
+  version_template: "{{ .Tag }}-snapshot"
+release:
+  github:
+    owner: rakeshavasarala
+    name: az9s
+brews:
+  - name: az9s
+    repository:
+      owner: rakeshavasarala
+      name: homebrew-tap
+    homepage: https://github.com/rakeshavasarala/az9s
+    description: A k9s-style terminal UI for Azure
+    license: Apache-2.0

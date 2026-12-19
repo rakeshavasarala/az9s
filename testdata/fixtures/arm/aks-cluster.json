@@ -1,0 +1,8 @@
+{
+  "id": "/subscriptions/00000000-0000-0000-0000-000000000011/resourceGroups/app-prod-rg/providers/Microsoft.ContainerService/managedClusters/contoso-aks",
+  "name": "contoso-aks",
+  "properties": {
+    "powerState": { "code": "Running" },
+    "kubernetesVersion": "1.31.2"
+  }
+}

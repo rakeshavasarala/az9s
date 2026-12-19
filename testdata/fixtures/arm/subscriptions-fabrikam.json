@@ -1,0 +1,13 @@
+{
+  "value": [
+    {
+      "authorizationSource": "RoleBased",
+      "displayName": "fabrikam-lab",
+      "id": "/subscriptions/00000000-0000-0000-0000-000000000012",
+      "managedByTenants": [],
+      "state": "Enabled",
+      "subscriptionId": "00000000-0000-0000-0000-000000000012",
+      "tenantId": "00000000-0000-0000-0000-000000000002"
+    }
+  ]
+}

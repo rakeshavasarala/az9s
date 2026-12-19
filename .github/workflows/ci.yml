@@ -1,0 +1,26 @@
+name: ci
+on:
+  push:
+  pull_request:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version: "stable"
+      - name: fixture GUIDs
+        run: bash scripts/check-fixture-guids.sh
+      - name: vet
+        run: go vet ./...
+      - name: test
+        run: go test -race ./...
+      - name: safety lint
+        run: |
+          go install github.com/rakeshavasarala/tui9s/cmd/safetylint@v0.1.0
+          go vet -vettool="$(go env GOPATH)/bin/safetylint" ./internal/resource
+      - name: golangci-lint
+        uses: golangci/golangci-lint-action@v8
+        with:
+          version: latest

@@ -1,0 +1,35 @@
+{
+  "count": 1,
+  "data": [
+    {
+      "id": "/subscriptions/00000000-0000-0000-0000-000000000011/resourceGroups/app-prod-rg/providers/Microsoft.ContainerService/managedClusters/contoso-aks",
+      "name": "contoso-aks",
+      "resourceGroup": "app-prod-rg",
+      "subscriptionId": "00000000-0000-0000-0000-000000000011",
+      "location": "westeurope",
+      "tags": { "env": "prod" },
+      "version": "1.31.2",
+      "powerState": "Running",
+      "pools": [
+        {
+          "name": "system",
+          "mode": "System",
+          "vmSize": "Standard_D4s_v5",
+          "count": 2,
+          "minCount": 2,
+          "maxCount": 4,
+          "orchestratorVersion": "1.31.2",
+          "osType": "Linux",
+          "availabilityZones": ["1", "2"]
+        }
+      ],
+      "network": "azure",
+      "private": "false",
+      "upgrade": "stable",
+      "aadProfile": { "managed": true }
+    }
+  ],
+  "facets": [],
+  "resultTruncated": "false",
+  "totalRecords": 1
+}

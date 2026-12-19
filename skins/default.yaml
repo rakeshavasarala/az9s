@@ -1,0 +1,9 @@
+fg: white
+bg: black
+header: aqua
+border: blue
+title: aqua
+selectedFg: black
+selectedBg: aqua
+error: red
+hint: yellow

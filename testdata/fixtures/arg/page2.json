@@ -1,0 +1,14 @@
+{
+  "count": 1,
+  "data": [
+    {
+      "id": "/subscriptions/00000000-0000-0000-0000-000000000011/resourceGroups/app-prod-rg/providers/Microsoft.KeyVault/vaults/contoso-prod-kv",
+      "name": "contoso-prod-kv",
+      "type": "microsoft.keyvault/vaults",
+      "location": "westeurope"
+    }
+  ],
+  "facets": [],
+  "resultTruncated": "false",
+  "totalRecords": 2
+}

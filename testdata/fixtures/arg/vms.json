@@ -1,0 +1,38 @@
+{
+  "count": 2,
+  "data": [
+    {
+      "id": "/subscriptions/00000000-0000-0000-0000-000000000011/resourceGroups/app-prod-rg/providers/Microsoft.Compute/virtualMachines/contoso-web-vm",
+      "name": "contoso-web-vm",
+      "resourceGroup": "app-prod-rg",
+      "subscriptionId": "00000000-0000-0000-0000-000000000011",
+      "location": "westeurope",
+      "tags": { "env": "prod" },
+      "zones": ["1"],
+      "vmSize": "Standard_D2s_v5",
+      "powerState": "PowerState/running",
+      "osType": "Linux",
+      "privateIP": "10.0.1.4",
+      "publicIpAddress": "203.0.113.10",
+      "nicId": "/subscriptions/00000000-0000-0000-0000-000000000011/resourceGroups/app-prod-rg/providers/Microsoft.Network/networkInterfaces/contoso-web-nic"
+    },
+    {
+      "id": "/subscriptions/00000000-0000-0000-0000-000000000013/resourceGroups/lab-rg/providers/Microsoft.Compute/virtualMachines/fabrikam-lab-vm",
+      "name": "fabrikam-lab-vm",
+      "resourceGroup": "lab-rg",
+      "subscriptionId": "00000000-0000-0000-0000-000000000013",
+      "location": "northeurope",
+      "tags": { "env": "lab" },
+      "zones": [],
+      "vmSize": "Standard_B2s",
+      "powerState": "PowerState/deallocated",
+      "osType": "Linux",
+      "privateIP": "10.1.0.4",
+      "publicIpAddress": "",
+      "nicId": "/subscriptions/00000000-0000-0000-0000-000000000013/resourceGroups/lab-rg/providers/Microsoft.Network/networkInterfaces/fabrikam-lab-nic"
+    }
+  ],
+  "facets": [],
+  "resultTruncated": "false",
+  "totalRecords": 2
+}

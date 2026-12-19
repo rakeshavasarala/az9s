@@ -1,0 +1,50 @@
+[
+  {
+    "cloudName": "AzureCloud",
+    "homeTenantId": "00000000-0000-0000-0000-000000000001",
+    "id": "00000000-0000-0000-0000-000000000011",
+    "isDefault": true,
+    "managedByTenants": [],
+    "name": "contoso-prod",
+    "state": "Enabled",
+    "tenantDefaultDomain": "contoso.example.internal",
+    "tenantDisplayName": "Contoso",
+    "tenantId": "00000000-0000-0000-0000-000000000001",
+    "user": {
+      "name": "ada@contoso.example.internal",
+      "type": "user"
+    }
+  },
+  {
+    "cloudName": "AzureCloud",
+    "homeTenantId": "00000000-0000-0000-0000-000000000001",
+    "id": "00000000-0000-0000-0000-000000000013",
+    "isDefault": false,
+    "managedByTenants": [
+      { "tenantId": "00000000-0000-0000-0000-000000000001" }
+    ],
+    "name": "fabrikam-delegated",
+    "state": "Enabled",
+    "tenantId": "00000000-0000-0000-0000-000000000002",
+    "user": {
+      "name": "ada@contoso.example.internal",
+      "type": "user"
+    }
+  },
+  {
+    "cloudName": "AzureCloud",
+    "homeTenantId": "00000000-0000-0000-0000-000000000002",
+    "id": "00000000-0000-0000-0000-000000000012",
+    "isDefault": false,
+    "managedByTenants": [],
+    "name": "fabrikam-lab",
+    "state": "Enabled",
+    "tenantDefaultDomain": "fabrikam.example.internal",
+    "tenantDisplayName": "Fabrikam",
+    "tenantId": "00000000-0000-0000-0000-000000000002",
+    "user": {
+      "name": "ada@fabrikam.example.internal",
+      "type": "user"
+    }
+  }
+]

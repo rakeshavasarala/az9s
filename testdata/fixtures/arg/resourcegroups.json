@@ -1,0 +1,26 @@
+{
+  "count": 2,
+  "data": [
+    {
+      "id": "/subscriptions/00000000-0000-0000-0000-000000000011/resourceGroups/app-prod-rg",
+      "name": "app-prod-rg",
+      "subscriptionId": "00000000-0000-0000-0000-000000000011",
+      "subscriptionName": "contoso-prod",
+      "location": "westeurope",
+      "resourceCount": 4,
+      "tags": { "env": "prod", "owner": "platform" }
+    },
+    {
+      "id": "/subscriptions/00000000-0000-0000-0000-000000000013/resourceGroups/lab-rg",
+      "name": "lab-rg",
+      "subscriptionId": "00000000-0000-0000-0000-000000000013",
+      "subscriptionName": "fabrikam-delegated",
+      "location": "northeurope",
+      "resourceCount": 1,
+      "tags": { "env": "lab" }
+    }
+  ],
+  "facets": [],
+  "resultTruncated": "false",
+  "totalRecords": 2
+}

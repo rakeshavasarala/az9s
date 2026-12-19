@@ -1,0 +1,9 @@
+fg: black
+bg: white
+header: navy
+border: blue
+title: navy
+selectedFg: white
+selectedBg: navy
+error: maroon
+hint: olive

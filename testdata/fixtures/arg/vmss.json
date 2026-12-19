@@ -1,0 +1,20 @@
+{
+  "count": 1,
+  "data": [
+    {
+      "id": "/subscriptions/00000000-0000-0000-0000-000000000011/resourceGroups/app-prod-rg/providers/Microsoft.Compute/virtualMachineScaleSets/contoso-web-vmss",
+      "name": "contoso-web-vmss",
+      "resourceGroup": "app-prod-rg",
+      "subscriptionId": "00000000-0000-0000-0000-000000000011",
+      "location": "westeurope",
+      "tags": { "env": "prod" },
+      "size": "Standard_D2s_v5",
+      "capacity": 2,
+      "orchestration": "Uniform",
+      "upgradePolicy": "Rolling"
+    }
+  ],
+  "facets": [],
+  "resultTruncated": "false",
+  "totalRecords": 1
+}

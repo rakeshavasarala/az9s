@@ -1,0 +1,32 @@
+{
+  "count": 2,
+  "data": [
+    {
+      "id": "/subscriptions/00000000-0000-0000-0000-000000000011/resourceGroups/app-prod-rg/providers/Microsoft.ContainerRegistry/registries/contosoprodacr",
+      "name": "contosoprodacr",
+      "resourceGroup": "app-prod-rg",
+      "subscriptionId": "00000000-0000-0000-0000-000000000011",
+      "location": "westeurope",
+      "tags": { "env": "prod" },
+      "sku": "Standard",
+      "adminUser": "false",
+      "publicAccess": "Enabled",
+      "loginServer": "contosoprodacr.azurecr.io"
+    },
+    {
+      "id": "/subscriptions/00000000-0000-0000-0000-000000000013/resourceGroups/lab-rg/providers/Microsoft.ContainerRegistry/registries/fabrikamlabacr",
+      "name": "fabrikamlabacr",
+      "resourceGroup": "lab-rg",
+      "subscriptionId": "00000000-0000-0000-0000-000000000013",
+      "location": "northeurope",
+      "tags": { "env": "lab" },
+      "sku": "Basic",
+      "adminUser": "false",
+      "publicAccess": "Enabled",
+      "loginServer": "fabrikamlabacr.azurecr.io"
+    }
+  ],
+  "facets": [],
+  "resultTruncated": "false",
+  "totalRecords": 2
+}

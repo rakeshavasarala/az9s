@@ -1,0 +1,17 @@
+#!/usr/bin/env bash
+set -euo pipefail
+root="$(cd "$(dirname "$0")/../.." && pwd)"
+if [[ "${1:-}" == "version" ]]; then
+  echo '{"azure-cli":"2.87.0","azure-cli-core":"2.87.0"}'
+  exit 0
+fi
+if [[ "${1:-}" == "account" && "${2:-}" == "list" ]]; then
+  cat "${AZ9S_FAKE_ACCOUNTS:-$root/testdata/fixtures/az/account-list.json}"
+  exit 0
+fi
+if [[ "${1:-}" == "account" && "${2:-}" == "get-access-token" ]]; then
+  echo '{"accessToken":"fake-token","expiresOn":"2099-01-01 00:00:00.000000","tenant":"00000000-0000-0000-0000-000000000001","tokenType":"Bearer"}'
+  exit 0
+fi
+echo "unsupported fake az invocation: $*" >&2
+exit 1

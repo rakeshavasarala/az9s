@@ -1,0 +1,14 @@
+{
+  "count": 1,
+  "data": [
+    {
+      "name": "contosoprodsa",
+      "type": "microsoft.storage/storageaccounts",
+      "id": "/subscriptions/00000000-0000-0000-0000-000000000011/resourceGroups/app-prod-rg/providers/Microsoft.Storage/storageAccounts/contosoprodsa",
+      "location": "westeurope"
+    }
+  ],
+  "facets": [],
+  "resultTruncated": "false",
+  "totalRecords": 1
+}

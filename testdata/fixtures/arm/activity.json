@@ -1,0 +1,22 @@
+{
+  "value": [
+    {
+      "caller": "ada@contoso.example.internal",
+      "correlationId": "00000000-0000-0000-0000-000000000021",
+      "eventDataId": "00000000-0000-0000-0000-000000000022",
+      "eventTimestamp": "2026-12-18T10:14:26.9792776Z",
+      "id": "/subscriptions/00000000-0000-0000-0000-000000000011/resourceGroups/app-prod-rg/providers/Microsoft.Storage/storageAccounts/contosoprodsa/events/00000000-0000-0000-0000-000000000022/ticks/638000000000000000",
+      "operationName": {
+        "localizedValue": "Microsoft.Storage/storageAccounts/write",
+        "value": "Microsoft.Storage/storageAccounts/write"
+      },
+      "resourceGroupName": "app-prod-rg",
+      "resourceId": "/subscriptions/00000000-0000-0000-0000-000000000011/resourceGroups/app-prod-rg/providers/Microsoft.Storage/storageAccounts/contosoprodsa",
+      "status": {
+        "localizedValue": "Succeeded",
+        "value": "Succeeded"
+      },
+      "subscriptionId": "00000000-0000-0000-0000-000000000011"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "value": [
+    {
+      "authorizationSource": "RoleBased",
+      "displayName": "contoso-prod",
+      "id": "/subscriptions/00000000-0000-0000-0000-000000000011",
+      "managedByTenants": [],
+      "state": "Enabled",
+      "subscriptionId": "00000000-0000-0000-0000-000000000011",
+      "tenantId": "00000000-0000-0000-0000-000000000001"
+    },
+    {
+      "authorizationSource": "RoleBased",
+      "displayName": "fabrikam-delegated",
+      "id": "/subscriptions/00000000-0000-0000-0000-000000000013",
+      "managedByTenants": [
+        { "tenantId": "00000000-0000-0000-0000-000000000001" }
+      ],
+      "state": "Enabled",
+      "subscriptionId": "00000000-0000-0000-0000-000000000013",
+      "tenantId": "00000000-0000-0000-0000-000000000002"
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+{
+  "repositories": ["production/alpine", "testing/alpine"]
+}

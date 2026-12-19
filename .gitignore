@@ -1,0 +1,11 @@
+/bin/
+/dist/
+/coverage.out
+*.exe
+*.test
+.idea/
+.vscode/
+.DS_Store
+/az9s
+/tmp/
+/docs/az9s a k9s-style terminal UI for Azure.md
