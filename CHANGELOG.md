@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Adopt tui9s v0.2.0 plugins, with variables for the current views and README examples
+
 ## 0.2.0
 
 - VM, scale set, AKS and ACR views with drill-downs

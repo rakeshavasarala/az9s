@@ -29,8 +29,8 @@ github.com/lucasb-eyer/go-colorful v1.3.0 h1:2/yBRLdWBZKrf7gB40FoiKfAWYQ0lqNcbuQ
 github.com/lucasb-eyer/go-colorful v1.3.0/go.mod h1:R4dSotOR9KMtayYi1e77YzuveK+i7ruzyGqttikkLy0=
 github.com/pkg/browser v0.0.0-20240102092130-5ac0b6a4141c h1:+mdjkGKdHQG3305AYmdv1U2eRNDiU2ErMBj1gwrq8eQ=
 github.com/pkg/browser v0.0.0-20240102092130-5ac0b6a4141c/go.mod h1:7rwL4CYBLnjLxUqIJNnCWiEdr3bn6IUYi15bNlnbCCU=
-github.com/rakeshavasarala/tui9s v0.1.0 h1:7bgeDQ3zmGwMCR+4N3fkA4g26SunHjydtBi28THPqj4=
-github.com/rakeshavasarala/tui9s v0.1.0/go.mod h1:5uBS+z4UXYHYFRhIE4Eo+zkt3mseK58Bj4urWluzs/o=
+github.com/rakeshavasarala/tui9s v0.2.0 h1:FoTpAjX2fScFGHhDQvlIe+CfHRCycxMGpEyQq9mig0A=
+github.com/rakeshavasarala/tui9s v0.2.0/go.mod h1:5uBS+z4UXYHYFRhIE4Eo+zkt3mseK58Bj4urWluzs/o=
 github.com/rivo/tview v0.42.0 h1:b/ftp+RxtDsHSaynXTbJb+/n/BxDEi+W3UfF5jILK6c=
 github.com/rivo/tview v0.42.0/go.mod h1:cSfIYfhpSGCjp3r/ECJb+GKS7cGJnqV8vfjQPwoXyfY=
 github.com/rivo/uniseg v0.4.7 h1:WUdvkW8uEhrYfLC4ZzdpI2ztxP1I582+49Oc5Mq64VQ=

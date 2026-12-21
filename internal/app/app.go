@@ -18,9 +18,11 @@ import (
 	"github.com/rakeshavasarala/az9s/internal/client/arm"
 	"github.com/rakeshavasarala/az9s/internal/config"
 	"github.com/rakeshavasarala/az9s/internal/model"
+	"github.com/rakeshavasarala/az9s/internal/plugins"
 	"github.com/rakeshavasarala/az9s/internal/resource"
 	tuiapp "github.com/rakeshavasarala/tui9s/app"
 	tuicfg "github.com/rakeshavasarala/tui9s/config"
+	tuiplugin "github.com/rakeshavasarala/tui9s/plugin"
 	tuires "github.com/rakeshavasarala/tui9s/resource"
 	"github.com/rakeshavasarala/tui9s/ui"
 	"github.com/rivo/tview"
@@ -552,6 +554,26 @@ func (h *azHost) CellStyle(text string) tcell.Color {
 		return tcell.ColorYellow
 	}
 	return tcell.ColorDefault
+}
+
+func (h *azHost) PluginDefaults() []byte { return plugins.Defaults() }
+func (h *azHost) PluginEnv() (map[string]string, error) {
+	sub := ""
+	if h.app.backend != nil {
+		sub = h.app.backend.PinnedSub
+	}
+	if sub == "" {
+		sub = h.app.cfg.Current.DefaultSubscription
+	}
+	return plugins.Env(h.app.cfg.Current, sub)
+}
+func (h *azHost) ReservedChords() []string { return plugins.Reserved() }
+func (h *azHost) AuditPlugin(e tuiplugin.PluginAuditEntry) {
+	plugins.Audit(e)
+}
+func (h *azHost) AppVarNames() []string { return plugins.AppVarNames() }
+func (h *azHost) AppVars() map[string]string {
+	return plugins.AppVars(h.app.cfg.Current)
 }
 
 func (a *App) switchContext(id string) {
