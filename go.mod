@@ -6,7 +6,7 @@ require (
 	github.com/Azure/azure-sdk-for-go/sdk/azcore v1.24.1
 	github.com/Azure/azure-sdk-for-go/sdk/azidentity v1.15.0
 	github.com/gdamore/tcell/v2 v2.13.10
-	github.com/rakeshavasarala/tui9s v0.2.0
+	github.com/rakeshavasarala/tui9s v0.2.1
 	github.com/rivo/tview v0.42.0
 	github.com/spf13/cobra v1.10.2
 	github.com/stretchr/testify v1.12.1
